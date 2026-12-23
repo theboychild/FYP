@@ -1,0 +1,10 @@
+# Downloaded benchmark data and generated outputs remain local until redistribution rights are confirmed.
+data/raw/
+data/processed/
+models/
+
+# Local configuration and Python artifacts
+.env
+.venv/
+__pycache__/
+*.py[cod]
